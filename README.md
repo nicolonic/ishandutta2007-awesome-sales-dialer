@@ -1,6 +1,6 @@
 # Awesome-Sales-Dialer
 
-# Top Sales Dialer Tools Ecosystem
+## Top Sales Dialer Tools Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Power Dialers, Parallel/Progressive Dialing, Sales Calling, Click-to-Call & Outbound Campaign Management*  
