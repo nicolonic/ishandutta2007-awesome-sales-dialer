@@ -1,6 +1,15 @@
-# Awesome-Sales-Dialer
+# 📞 Awesome-Sales-Dialer
 
-## Top Sales Dialer Tools Ecosystem
+<div align="center">
+  <img src="./assets/banner.svg" alt="Awesome Sales Dialer Banner" width="100%" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</div>
+
+## 🌟 Top Sales Dialer Tools Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Power Dialers, Parallel/Progressive Dialing, Sales Calling, Click-to-Call & Outbound Campaign Management*  
@@ -14,71 +23,49 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
+## 📑 Table of Contents
+- [SaaS/Hosted Platforms](#saashosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-## SaaS/Hosted Platforms
+## 🏢 SaaS/Hosted Platforms
 
-- **[Aircall](https://aircall.io/)**  
-  Cloud-based phone system and sales dialer with browser calling, integrations, call analytics, and team collaboration features popular with modern sales teams.
+| Name | Description | Pricing | Free Tier Limit | Company Size (Revenue/Valuation) |
+|---|---|---|---|---|
+| **[RingCentral MVP](https://www.ringcentral.com/)** | Unified communications platform that includes robust calling, dialing, and contact-center capabilities for sales teams. | Starts at $20/user/month | None (Free Trial available) | ~$2.2B Revenue |
+| **[Five9](https://www.five9.com/)** | Enterprise cloud contact-center platform with advanced predictive/progressive dialing, IVR, and omnichannel agent tools. | Starts at $149/month | None | ~$910M Revenue |
+| **[Aircall](https://aircall.io/)** | Cloud-based phone system and sales dialer with browser calling, integrations, call analytics, and team collaboration features popular with modern sales teams. | Starts at $30/user/month | None (Free Trial available) | ~$1B Valuation |
+| **[Orum](https://www.orum.com/)** | Parallel dialer and sales engagement tool focused on maximizing talk time and connect rates for outbound sales teams. | Custom pricing | None | ~$200M+ Valuation |
+| **[Nooks](https://www.nooks.ai/)** | AI-assisted sales engagement and dialing platform that combines parallel dialing with conversation intelligence and coaching. | Custom pricing | None | ~$100M+ Valuation |
+| **[CloudTalk](https://www.cloudtalk.io/)** | Business phone system and power dialer focused on sales and support teams, offering call automation, CRM sync, and analytics. | Starts at $25/user/month | None (Free Trial available) | ~$100M+ Valuation |
+| **[Close Call Assistant](https://www.close.com/)** | Calling and dialing features within the Close CRM, optimized for high-velocity sales workflows. | Starts at $49/user/month | None (Free Trial available) | ~$20M ARR |
+| **[JustCall](https://justcall.io/)** | Sales dialer and phone system with power dialing, SMS, voicemail drops, and deep CRM integrations for outbound teams. | Starts at $29/user/month | None (Free Trial available) | ~$10M+ ARR |
+| **[PhoneBurner](https://www.phoneburner.com/)** | High-velocity power dialer designed specifically for sales outreach, with rapid dialing, local presence, and campaign management. | Starts at $149/user/month | None (Free Trial available) | ~$10M-50M Revenue |
+| **[Koncert](https://www.koncert.com/)** | Sales acceleration platform with power and parallel dialing capabilities, local presence, and CRM integrations. | Custom pricing | None | ~$10M-50M Revenue |
 
-- **[CloudTalk](https://www.cloudtalk.io/)**  
-  Business phone system and power dialer focused on sales and support teams, offering call automation, CRM sync, and analytics.
+## 💻 Open-Source GitHub Projects
 
-- **[JustCall](https://justcall.io/)**  
-  Sales dialer and phone system with power dialing, SMS, voicemail drops, and deep CRM integrations for outbound teams.
-
-- **[PhoneBurner](https://www.phoneburner.com/)**  
-  High-velocity power dialer designed specifically for sales outreach, with rapid dialing, local presence, and campaign management.
-
-- **[Nooks](https://www.nooks.ai/)**  
-  AI-assisted sales engagement and dialing platform that combines parallel dialing with conversation intelligence and coaching.
-
-- **[Orum](https://www.orum.com/)**  
-  Parallel dialer and sales engagement tool focused on maximizing talk time and connect rates for outbound sales teams.
-
-- **[Koncert](https://www.koncert.com/)**  
-  Sales acceleration platform with power and parallel dialing capabilities, local presence, and CRM integrations.
-
-- **[Close Call Assistant](https://www.close.com/)**  
-  Calling and dialing features within the Close CRM, optimized for high-velocity sales workflows.
-
-- **[RingCentral MVP](https://www.ringcentral.com/)**  
-  Unified communications platform that includes robust calling, dialing, and contact-center capabilities for sales teams.
-
-- **[Five9](https://www.five9.com/)**  
-  Enterprise cloud contact-center platform with advanced predictive/progressive dialing, IVR, and omnichannel agent tools.
-
-## Open-Source GitHub Projects
-
-- **[ViciDial / VICIdial](https://www.vicidial.org/)**  
-  The most widely deployed open-source predictive and progressive dialer / contact-center platform. Asterisk-based, supports blended inbound/outbound, campaign management, agent scripting, and large-scale installations.
-
-- **[GOautodial](https://goautodial.org/)**  
-  Modernized open-source dialer built on the ViciDial/Asterisk core, offering a cleaner web UI, REST APIs, predictive/preview/manual dialing, and omnichannel features.
-
-- **[ICTDialer / ICTContact](https://www.ictdialer.com/)**  
-  FreeSWITCH- and Asterisk-based open-source dialer and contact-center platforms supporting preview, progressive, and predictive campaigns plus multi-channel capabilities.
-
-- **[DialerJazz](https://github.com/moazzam-07/DialerJazz)**  
-  Modern open-source power dialer with a premium UI, Tinder-style swipe mode, automated power dialing, WebRTC/Twilio/Telnyx connectivity, and built-in lead management.
-
-- **[Astradial](https://github.com/astradial/astradial)**  
-  Open-source business phone system with call queues, CRM, AI voice bots, routing, and automation — self-hostable with Docker.
-
-- **[OpenCloser](https://github.com/issacops/opencloser-v2)**  
+- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** [![GitHub stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
+  Software telephony platform used as the engine for most open-source dialers and contact-center solutions.
+- **[Asterisk](https://github.com/asterisk/asterisk)** [![GitHub stars](https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white)](https://github.com/asterisk/asterisk/stargazers)  
+  Foundational open-source telephony platform used as the engine for most open-source dialers and contact-center solutions.
+- **[Drachtio Server](https://github.com/drachtio/drachtio-server)** [![GitHub stars](https://img.shields.io/github/stars/drachtio/drachtio-server?style=social&color=white)](https://github.com/drachtio/drachtio-server/stargazers)  
+  High-performance C++ SIP server for Node.js apps.
+- **[OpenCloser](https://github.com/issacops/opencloser-v2)** [![GitHub stars](https://img.shields.io/github/stars/issacops/opencloser-v2?style=social&color=white)](https://github.com/issacops/opencloser-v2/stargazers)  
   Open-source AI sales platform featuring local AI voice callers (SDR), power dialing, objection handling, call coaching, and Kanban CRM.
+- **[DialerJazz](https://github.com/moazzam-07/DialerJazz)** [![GitHub stars](https://img.shields.io/github/stars/moazzam-07/DialerJazz?style=social&color=white)](https://github.com/moazzam-07/DialerJazz/stargazers)  
+  Modern open-source power dialer with a premium UI, Tinder-style swipe mode, automated power dialing, WebRTC/Twilio/Telnyx connectivity, and built-in lead management.
+- **[Astradial](https://github.com/astradial/astradial)** [![GitHub stars](https://img.shields.io/github/stars/astradial/astradial?style=social&color=white)](https://github.com/astradial/astradial/stargazers)  
+  Open-source business phone system with call queues, CRM, AI voice bots, routing, and automation — self-hostable with Docker.
+- **[ICTDialer / ICTContact](https://github.com/ictinnovations/ictdialer)** [![GitHub stars](https://img.shields.io/github/stars/ictinnovations/ictdialer?style=social&color=white)](https://github.com/ictinnovations/ictdialer/stargazers)  
+  FreeSWITCH- and Asterisk-based open-source dialer and contact-center platforms supporting preview, progressive, and predictive campaigns plus multi-channel capabilities.
+- **[GOautodial](https://github.com/goautodial/goautodial-ce-v4)** [![GitHub stars](https://img.shields.io/github/stars/goautodial/goautodial-ce-v4?style=social&color=white)](https://github.com/goautodial/goautodial-ce-v4/stargazers)  
+  Modernized open-source dialer built on the ViciDial/Asterisk core, offering a cleaner web UI, REST APIs, predictive/preview/manual dialing, and omnichannel features.
+- **[ViciDial](https://github.com/vicidial/vicidial)** [![GitHub stars](https://img.shields.io/github/stars/vicidial/vicidial?style=social&color=white)](https://github.com/vicidial/vicidial/stargazers)  
+  The most widely deployed open-source predictive and progressive dialer / contact-center platform.
 
-- **[DialSheet and BYOC power dialers](https://dialsheet.io/)**  
-  Open-source / self-hostable power dialer approaches that emphasize bring-your-own-carrier models to reduce telephony costs.
-
-- **[Asterisk + FreePBX / FreeSWITCH ecosystems](https://www.asterisk.org/)**  
-  Foundational open-source telephony platforms used as the engine for most open-source dialers and contact-center solutions.
-
-### Additional Strong Open-Source Options
+### ➕ Additional Strong Open-Source Options
 
 - Custom Twilio / Telnyx / WebRTC power-dialer projects and scripts.
 - **OpenACD** and other FreeSWITCH-based automated contact distribution systems.
@@ -88,16 +75,16 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 **Frameworks for building custom systems**: For high-volume predictive dialing start with **ViciDial** or **GOautodial**. For modern browser-based power dialing explore **DialerJazz** or similar WebRTC projects. Use **Asterisk/FreePBX** or **FreeSWITCH** as the telephony core, connect a SIP/WebRTC trunk (Twilio, Telnyx, etc.), and layer CRM/lead management and AI coaching tools as needed.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
 4. Submit PR with a short explanation.
 
-Star the repo if you find it useful!
+⭐ Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Outbound dialing is subject to strict regulations (TCPA, Do-Not-Call lists, consent requirements, GDPR, etc.). Open-source tools do not automatically provide compliance features — implement proper consent management, local presence rules, and call recording policies yourself.
@@ -107,3 +94,14 @@ Star the repo if you find it useful!
 
 **Made for sales teams, SDRs, call-center operators, and developers building outbound calling systems.**  
 Let's make sales dialing more open, controllable, and cost-effective.
+
+## 📈 Star History
+<div align="center">
+<a href="https://www.star-history.com/?repos=ishandutta2007%2FAwesome-Sales-Dialer&type=date&legend=bottom-right">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Sales-Dialer&type=date&theme=dark&legend=bottom-right" />
+<source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Sales-Dialer&type=date&legend=bottom-right" />
+<img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Sales-Dialer&type=date&legend=bottom-right" />
+</picture>
+</a>
+</div>
