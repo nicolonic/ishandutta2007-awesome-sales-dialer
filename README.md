@@ -43,6 +43,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[JustCall](https://justcall.io/)** | Sales dialer and phone system with power dialing, SMS, voicemail drops, and deep CRM integrations for outbound teams. | Starts at $29/user/month | None (Free Trial available) | ~$10M+ ARR |
 | **[PhoneBurner](https://www.phoneburner.com/)** | High-velocity power dialer designed specifically for sales outreach, with rapid dialing, local presence, and campaign management. | Starts at $149/user/month | None (Free Trial available) | ~$10M-50M Revenue |
 | **[Koncert](https://www.koncert.com/)** | Sales acceleration platform with power and parallel dialing capabilities, local presence, and CRM integrations. | Custom pricing | None | ~$10M-50M Revenue |
+| **[Autotouch AI](https://www.autotouch.ai/product/parallel-dialer)** | AI-first sales engagement platform with a built-in 6-line AI-native parallel and power dialer, Research Tables, 5-provider verified mobile/email waterfall enrichment, multichannel sequences, and 2-way Attio/HubSpot CRM sync. | Starts at $299/month (Starter, 1 seat, 5,000 credits); Growth from $599/month (2 seats, 12,000 credits) | 50 free credits + interactive demo (no card required) | Early-stage startup (Founded June 2024) |
 
 ## 💻 Open-Source GitHub Projects
 
